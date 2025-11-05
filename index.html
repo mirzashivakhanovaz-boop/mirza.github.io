@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sənin Saytın</title>
+  <meta name="description" content="Sənin qısa sayt təsviri." />
+  <style>
+    body{font-family:Inter,Arial,Helvetica,sans-serif;margin:0;color:#111;background:#f7f7f7}
+    header{background:#fff;padding:28px 24px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+    .container{max-width:980px;margin:28px auto;padding:0 16px}
+    h1{margin:0 0 8px;font-size:28px}
+    p.lead{margin:0;color:#444}
+    .card{background:#fff;padding:20px;border-radius:8px;box-shadow:0 4px 20px rgba(0,0,0,.04);margin-top:18px}
+    nav a{margin-right:12px;color:#0066cc;text-decoration:none}
+    footer{color:#666;font-size:13px;text-align:center;padding:28px 0}
+    .btn{display:inline-block;padding:10px 16px;border-radius:6px;background:#0066cc;color:#fff;text-decoration:none;margin-top:12px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav><a href="#">Ana səhifə</a><a href="#">Haqqında</a><a href="#">Əlaqə</a></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Salam! Bu sənin yeni saytındır.</h1>
+    <p class="lead">Burada məhsullarını, portfolionu və ya motivasiya yazılarını yerləşdirə bilərsən.</p>
+
+    <div class="card">
+      <h2>Biraz mətn</h2>
+      <p>Bu qutuya xidmətlər, qiymətlər və ya əlaqə məlumatlarını əlavə edə bilərsən.</p>
+      <a class="btn" href="mailto:senin@email.com">Əlaqə</a>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Sənin Adın — Bütün hüquqlar qorunur.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
